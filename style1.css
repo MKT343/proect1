@@ -1,0 +1,30 @@
+html {
+    background-color: #363636;
+    color:rgb(253, 255, 254);
+    text-align: left;
+    padding: 20px 200px;
+}
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 2px solid #ff00ff;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    overflow: hidden;
+    width: 20%;
+    background-color: rgb(0, 255, 149);
+    color:black;
+}
+a:hover {
+    color:#ff0000
+}
+img{
+    border-radius: 15px;
+    display: block;
+    overflow: hidden ;
+}
+header{
+    text-align: center;
+}
